@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dot Bookstore | Staff picks</title>
+  <meta name="description" content="Explore three staff picks from Dot Bookstore, read the stories behind them and check which titles are on the shelf.">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #172f2b; background: #fffaf0; font: 16px/1.55 Arial, sans-serif; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2, h3, .logo { font-family: Georgia, serif; line-height: 1.1; }
+    header, main, footer { width: min(1120px, 90%); margin: auto; }
+    header, nav, footer { display: flex; align-items: center; flex-wrap: wrap; gap: 12px 24px; }
+    header, footer { justify-content: space-between; padding: 22px 0; }
+    .logo { font-size: 26px; font-weight: bold; letter-spacing: -1px; }
+    .logo::before { content: ""; display: inline-block; background: #e55938; width: 18px; height: 18px; border-radius: 50%; margin-right: 7px; }
+    a { color: inherit; text-underline-offset: 5px; }
+    nav a { padding: 9px 0; }
+    :focus-visible { outline: 3px solid #c44324; outline-offset: 4px; }
+    .intro { display: grid; grid-template-columns: 1.35fr 1fr; align-items: center; background: #153d35; color: #fffaf0; padding: clamp(25px,5vw,65px); gap: 24px; border-radius: 16px; }
+    .eyebrow { color: #ffcc78; text-transform: uppercase; font-size: 12px; font-weight: bold; letter-spacing: 2px; }
+    h1 { font-size: clamp(40px,6vw,76px); font-weight: normal; letter-spacing: -0.045em; margin: 15px 0 20px; }
+    h1 em { color: #ffcc78; }
+    .intro p { max-width: 420px; }
+    .button { background: #ffcc78; color: #153d35; display: inline-block; margin-top: 24px; padding: 12px 22px; text-decoration: none; font-weight: bold; border-radius: 40px; }
+    .button:hover { background: white; }
+    svg { width: 100%; height: auto; }
+    #books { padding: 45px 0; }
+    h2 { font-size: 36px; letter-spacing: -1px; }
+    .shelf { display: grid; grid-template-columns: repeat(3,1fr); gap: 26px; margin-top: 21px; }
+    article { border-top: 1px solid #b6c1b0; padding-top: 20px; }
+    .art { display: grid; place-items: center; height: 220px; border-radius: 10px; background: #e7eddd; }
+    .cover { width: 122px; height: 174px; padding: 14px 11px 14px 17px; color: #fffaf0; font: bold 19px/1.07 Georgia,serif; box-shadow: inset 5px 0 #0002, 4px 3px #fffbed, 5px 4px #998d77, 8px 12px 16px #0002; display: flex; flex-direction: column; justify-content: space-between; }
+    .map { background: #a63729; transform: rotate(-6deg); }
+    .sea { background: #204878; transform: rotate(4deg); }
+    .tree { background: #31553b; transform: rotate(-4deg); }
+    .cover::after { content: ""; height: 51px; background: repeating-radial-gradient(circle at 50% 103%, transparent 0 6px,#ffdb94 7px 8px); }
+    article:nth-child(2) .art { background: #fae3cc; }
+    article:nth-child(3) .art { background: #e1e8ef; }
+    h3 { font-size: 23px; margin: 18px 0 5px; }
+    .by { color: #495d54; }
+    .stock { font-size: 14px; font-weight: bold; color: #19613a; margin: 10px 0; }
+    .out { color: #993a23; }
+    summary { cursor: pointer; text-decoration: underline; text-underline-offset: 4px; padding: 8px 0; }
+    #about { padding: 30px 0; border-block: 1px solid #b6c1b0; }
+    #about p { margin-top: 12px; max-width: 65ch; }
+    footer { font-size: 14px; }
+    @media (max-width: 720px) {
+      .intro, .shelf { grid-template-columns: 1fr; }
+      .intro svg { width: min(85%,280px); justify-self: center; }
+      .logo { font-size: 23px; }
+      header, nav { gap: 8px 14px; }
+      .shelf { gap: 28px; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header>
+    <p class="logo">Dot Bookstore</p>
+    <nav aria-label="Main">
+      <a href="#books">Books</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+  <main>
+    <section class="intro">
+      <div>
+        <p class="eyebrow">The bookseller’s shelf</p>
+        <h1>Find your next<br><em>good read.</em></h1>
+        <p>A map of forgotten streets, a letter from the sea, or a garden that blooms at midnight. Which story will you open first?</p>
+        <a class="button" href="#books">Browse our picks →</a>
+      </div>
+      <svg viewBox="0 0 400 310" aria-hidden="true">
+        <circle cx="202" cy="143" r="119" fill="#f5bd5e"/>
+        <ellipse cx="200" cy="282" rx="182" ry="14" fill="#0d2a25"/>
+        <g stroke="#133a32" stroke-width="4" stroke-linejoin="round">
+          <rect x="48" y="224" width="310" height="58" rx="13" fill="#ee6544"/>
+          <path d="M344 235H90Q67 252 90 271H344Q335 253 344 235Z" fill="#fff5d9"/>
+          <rect x="82" y="167" width="282" height="56" rx="10" fill="#8fb8b0"/>
+          <path d="M96 179H320Q339 195 320 211H96Q105 195 96 179Z" fill="#fff5d9"/>
+          <g transform="rotate(-9 192 147)">
+            <rect x="41" y="100" width="272" height="48" rx="10" fill="#ef724c"/>
+            <path d="M300 109H80Q63 124 80 139H300Q293 124 300 109Z" fill="#fff5d9"/>
+            <path d="M236 119H260V165L248 155L236 165Z" fill="#256c65"/>
+          </g>
+        </g>
+        <path fill="#fff4ce" d="M48 24L53 44L72 49L53 54L48 74L43 54L24 49L43 44ZM354 52L358 68L374 72L358 76L354 92L350 76L334 72L350 68Z"/>
+      </svg>
+    </section>
+    <section id="books">
+      <h2>Staff picks</h2>
+      <div class="shelf">
+        <article>
+          <div class="art" aria-hidden="true"><div class="cover map">The Map of Quiet Streets</div></div>
+          <h3>The Map of Quiet Streets</h3>
+          <p class="by">Maya Nabil</p>
+          <p class="stock out">Out of stock</p>
+          <details>
+            <summary>Read the synopsis</summary>
+            <p>A young cartographer discovers that the alleys missing from her grandfather’s map all lead to the same door.</p>
+          </details>
+        </article>
+        <article>
+          <div class="art" aria-hidden="true"><div class="cover sea">Letters to the Sea</div></div>
+          <h3>Letters to the Sea</h3>
+          <p class="by">Salma Farid</p>
+          <p class="stock">In stock</p>
+          <details>
+            <summary>Read the synopsis</summary>
+            <p>Every Friday a letter washes up on the shore of Alexandria. This week, it is addressed to the lighthouse keeper.</p>
+          </details>
+        </article>
+        <article>
+          <div class="art" aria-hidden="true"><div class="cover tree">The Midnight Garden</div></div>
+          <h3>The Midnight Garden</h3>
+          <p class="by">Omar Sami</p>
+          <p class="stock">In stock</p>
+          <details>
+            <summary>Read the synopsis</summary>
+            <p>Two neighbours discover that the flowers on their roof open for one hour each night and close around tiny handwritten notes.</p>
+          </details>
+        </article>
+      </div>
+    </section>
+    <section id="about">
+      <h2>About Dot Bookstore</h2>
+      <p>We’re a small independent bookshop in Alexandria. Our booksellers choose three stories for this shelf each month. Stop by to ask about a title or tell us what you’ve been reading.</p>
+    </section>
+  </main>
+  <footer><span>Dot Bookstore · Student project with fictional books</span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>
