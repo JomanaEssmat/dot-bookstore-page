@@ -24,7 +24,13 @@ Chrome Incognito, Mobile · Lighthouse 13.6.0 · 2 January 2027, Cairo
 - Maintain a median Mobile Performance score of at least 95 across three runs after adding search.
 - Reduce median total blocking time to 150 ms or less across those runs.
 - Eliminate the favicon error and reach 100 in Best Practices.
+**Verification method**
 
+After deployment, we will run Lighthouse three times
+in Chrome Incognito using Mobile mode and identical
+settings. We will calculate the median Performance
+score and Total Blocking Time, compare them with
+our targets, and document the results.
 ## 4. Proposed site
 
 Keep About static because it changes rarely. Use a full-stack catalogue to search live inventory by title or author. Show “Notify me” on unavailable books so readers can subscribe to a specific title.
